@@ -6,5 +6,6 @@
     "skyatlas": "https://skyatlas.lol",
     "github":   "https://github.com/aetheria-org/Aetheria",
     "modrinth": "https://modrinth.com/mod/aetheriamod",
-    "website":  "https://aetheria-org.github.io/"
+    "website":  "https://aetheria-org.github.io/",
+    "capes": "https://api.github.com/repos/aetheria-org/Aetheria-REPO/contents/capeData?ref=main"
 }
