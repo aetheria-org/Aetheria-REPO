@@ -1,0 +1,23 @@
+[
+  {
+    "capeID": "aetheria_cape",
+    "info": {
+      "capeName": "Aetheria Cape",
+      "description": "This cape has the icon of the Aetheria mod on a blue background",
+      "capeTags": [
+        "Aetheria","From The Authors",
+        "ASM"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/jef_cape.png",
+        "spriteSHA": "c8507b37742fbe8fad6d914efea023cc231f12dd",
+        "spriteName": "JEF",
+        "spriteID": "jef",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]
