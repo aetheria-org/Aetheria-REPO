@@ -1,0 +1,24 @@
+[
+  {
+    "capeID": "blue_waves_cape",
+    "info": {
+      "capeName": "Blue Waves",
+      "description": "A pixelated cape featuring cascading blue and white wave patterns",
+      "capeTags": [
+        "From the Authors",
+        "waves",
+        "water"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/blue_waves.png",
+        "spriteSHA": "abc8dd4d2760f750bffaa1226d2a0fddc6d3b996",
+        "spriteName": "blue_waves",
+        "spriteID": "blue_waves",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

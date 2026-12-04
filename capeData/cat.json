@@ -1,0 +1,25 @@
+[
+  {
+    "capeID": "cat_cape",
+    "info": {
+      "capeName": "Cat",
+      "description": "gray cat centered on a room background",
+      "capeTags": [
+        "From the Authors",
+        "cat",
+        "animal",
+        "feline"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/cat.png",
+        "spriteSHA": "474fb1d13df7e25dc84f1ee9d9671a85c1ae4301",
+        "spriteName": "cat",
+        "spriteID": "cat",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

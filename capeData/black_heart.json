@@ -1,0 +1,24 @@
+[
+  {
+    "capeID": "black_heart_cape",
+    "info": {
+      "capeName": "Black Heart",
+      "description": "A black cape featuring a prominent white heart emblem centered on the back",
+      "capeTags": [
+        "From the Authors",
+        "black",
+        "heart"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/black_heart.png",
+        "spriteSHA": "fde9fd7abf4980a18c5d106bafe803136ab27ca2",
+        "spriteName": "black_heart",
+        "spriteID": "black_heart",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

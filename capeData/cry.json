@@ -1,0 +1,24 @@
+[
+  {
+    "capeID": "cry_cape",
+    "info": {
+      "capeName": "Cry",
+      "description": "A black cape featuring basically nothing",
+      "capeTags": [
+        "From the Authors",
+        "black",
+        "sad"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/cry.png",
+        "spriteSHA": "6baee99f3a5feef10338eed4e98094e7e90ea46f",
+        "spriteName": "cry",
+        "spriteID": "cry",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "capeID": "confused_duck_cape",
+    "info": {
+      "capeName": "Confused Duck",
+      "description": "A pixelated duck with a bewildered expression and bright yellow nose",
+      "capeTags": [
+        "From the Authors",
+        "animal",
+        "bird",
+        "pixel art"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/confused_duck.png",
+        "spriteSHA": "01ccd87ba90f7c42b54425965057e8bc8f9c4758",
+        "spriteName": "confused_duck",
+        "spriteID": "confused_duck",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

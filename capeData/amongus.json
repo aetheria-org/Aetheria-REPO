@@ -1,0 +1,26 @@
+[
+  {
+    "capeID": "amongus_cape",
+    "info": {
+      "capeName": "AmongUs",
+      "description": "Red crewmate character with a visor on a maroon background",
+      "capeTags": [
+        "From the Authors",
+        "Among Us",
+        "red",
+        "game",
+        "character"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/amongus.png",
+        "spriteSHA": "a4803b65e5a6d3987a553891f12bc8af8cce70da",
+        "spriteName": "amongus",
+        "spriteID": "amongus",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

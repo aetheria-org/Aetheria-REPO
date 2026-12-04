@@ -1,0 +1,26 @@
+[
+  {
+    "capeID": "duck_1_cape",
+    "info": {
+      "capeName": "Duck 2",
+      "description": "A pixel art yellow duck viewed from front on a black background",
+      "capeTags": [
+        "From the Authors",
+        "duck",
+        "animal",
+        "pixel art",
+        "yellow"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/duck-1.png",
+        "spriteSHA": "ff00996a21380b3c96af21758dcaad9b3865e9cd",
+        "spriteName": "duck-1",
+        "spriteID": "duck_1",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "capeID": "axolotl_cape",
+    "info": {
+      "capeName": "Axolotl",
+      "description": "Pink axolotl cape with dark eyes, pink gills",
+      "capeTags": [
+        "From the Authors",
+        "axolotl",
+        "water"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/axolotl.png",
+        "spriteSHA": "f1b22fca63a0e83e51a84435eeabe6fa8190d6bb",
+        "spriteName": "axolotl",
+        "spriteID": "axolotl",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]
