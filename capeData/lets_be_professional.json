@@ -1,0 +1,27 @@
+[
+  {
+    "capeID": "lets_be_professional_cape",
+    "info": {
+      "capeName": "Let's Be Professional",
+      "description": "a cat wearing a tie and a 'lets be professional' qoute above it",
+      "capeTags": [
+        "From the Authors",
+        "professional",
+        "formal",
+        "tie",
+        "cat",
+        "meme"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/lets_be_professional.png",
+        "spriteSHA": "f7570030ee4b431f3f145ceb4ef80ba6a38b9334",
+        "spriteName": "lets_be_professional",
+        "spriteID": "lets_be_professional",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

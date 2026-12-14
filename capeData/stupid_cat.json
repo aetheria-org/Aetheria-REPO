@@ -1,0 +1,25 @@
+[
+  {
+    "capeID": "stupid_cat_cape",
+    "info": {
+      "capeName": "Stupid Cat",
+      "description": "an image of a cat making a goofy face",
+      "capeTags": [
+        "From the Authors",
+        "cat",
+        "goofy",
+        "stupid"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/stupid_cat.png",
+        "spriteSHA": "94416e209d7679c140cf6b5ae2bdda12e23164ae",
+        "spriteName": "stupid_cat",
+        "spriteID": "stupid_cat",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

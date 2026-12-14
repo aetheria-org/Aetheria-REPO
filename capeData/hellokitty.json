@@ -1,0 +1,27 @@
+[
+  {
+    "capeID": "hellokitty_cape",
+    "info": {
+      "capeName": "Hello Kitty 2",
+      "description": "Hello Kitty face wearing a red bow on a pink background",
+      "capeTags": [
+        "From the Authors",
+        "hello kitty",
+        "kitty",
+        "hello",
+        "pink",
+        "pixel art"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/hellokitty.png",
+        "spriteSHA": "02244312bf280ccde5ccd0ac90b7c35071d3869c",
+        "spriteName": "hellokitty",
+        "spriteID": "hellokitty",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

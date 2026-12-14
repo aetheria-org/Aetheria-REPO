@@ -1,0 +1,26 @@
+[
+  {
+    "capeID": "moony_sky_cape",
+    "info": {
+      "capeName": "Moony Sky",
+      "description": "Pink-Purple cape featuring a bright yellow crescent moon and twinkling stars",
+      "capeTags": [
+        "From the Authors",
+        "moon",
+        "stars",
+        "sky",
+        "pink"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/moony_sky.png",
+        "spriteSHA": "c59f139c587f70fdb96b43fb1719a2f661dccfb5",
+        "spriteName": "moony_sky",
+        "spriteID": "moony_sky",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

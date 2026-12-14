@@ -1,0 +1,25 @@
+[
+  {
+    "capeID": "kurisu_cape",
+    "info": {
+      "capeName": "Kurisu",
+      "description": "Reddish-brown hair with yellow hairpins, black coat, and white shirt detailing",
+      "capeTags": [
+        "From the Authors",
+        "kurisu",
+        "anime",
+        "reddish"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/kurisu.png",
+        "spriteSHA": "d607791ee0cf8aeb66ce0836f44e436a7acde93b",
+        "spriteName": "kurisu",
+        "spriteID": "kurisu",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

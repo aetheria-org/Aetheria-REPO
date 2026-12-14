@@ -1,0 +1,26 @@
+[
+  {
+    "capeID": "rem_cape",
+    "info": {
+      "capeName": "Rem",
+      "description": "pixel art of the character rem from re:zero",
+      "capeTags": [
+        "From the Authors",
+        "anime",
+        "pink",
+        "rem",
+        "re:zero"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/rem.png",
+        "spriteSHA": "03f3db7a9a2d813ad2676a2c6be6cc7cc87fe015",
+        "spriteName": "rem",
+        "spriteID": "rem",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

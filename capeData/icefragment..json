@@ -1,0 +1,25 @@
+[
+  {
+    "capeID": "icefragment_cape",
+    "info": {
+      "capeName": "Ice Fragment",
+      "description": "Ice droplet on a night sky background",
+      "capeTags": [
+        "From the Authors",
+        "ice",
+        "white",
+        "night"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/icefragment.png",
+        "spriteSHA": "c6da2b9c6448ec28dbeef8d47001519deca4556c",
+        "spriteName": "icefragment",
+        "spriteID": "icefragment",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

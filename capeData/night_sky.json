@@ -1,0 +1,26 @@
+[
+  {
+    "capeID": "night_sky_cape",
+    "info": {
+      "capeName": "Night Sky",
+      "description": "A dark blue cape scattered with twinkling white stars resembling the night sky",
+      "capeTags": [
+        "From the Authors",
+        "black",
+        "night",
+        "midnight",
+        "stars"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/night_sky.png",
+        "spriteSHA": "0db76c7e0ea6d4a8dea18c7b0ceb3a3bd9d48f06",
+        "spriteName": "night_sky",
+        "spriteID": "night_sky",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

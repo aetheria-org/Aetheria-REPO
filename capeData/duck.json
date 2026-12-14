@@ -1,0 +1,25 @@
+[
+  {
+    "capeID": "duck_cape",
+    "info": {
+      "capeName": "Duck",
+      "description": "A white-yellow duck with an yellow beak and feet on a white background",
+      "capeTags": [
+        "From the Authors",
+        "duck",
+        "animal",
+        "yellow"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/duck.png",
+        "spriteSHA": "3178084b4f335382044551e67b4255b457c16982",
+        "spriteName": "duck",
+        "spriteID": "duck",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

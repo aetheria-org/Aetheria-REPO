@@ -1,0 +1,26 @@
+[
+  {
+    "capeID": "hello_kitty_cape",
+    "info": {
+      "capeName": "Hello Kitty",
+      "description": "Pink cape featuring Hello Kitty's face and iconic red bow",
+      "capeTags": [
+        "From the Authors",
+        "hello kitty",
+        "kitty",
+        "hello",
+        "pink"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/hello_kitty.png",
+        "spriteSHA": "412d53e94f3f350c6624f7fba3084b0d002df38b",
+        "spriteName": "hello_kitty",
+        "spriteID": "hello_kitty",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

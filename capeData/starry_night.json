@@ -1,0 +1,26 @@
+[
+  {
+    "capeID": "starry_night_cape",
+    "info": {
+      "capeName": "Starry Night",
+      "description": "a cape with a view of the galaxy's night",
+      "capeTags": [
+        "From the Authors",
+        "sky",
+        "galaxy",
+        "purple",
+        "black"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/starry_night.png",
+        "spriteSHA": "8ba7178ea48e24ceba971218cf7b76c1c226b483",
+        "spriteName": "starry_night",
+        "spriteID": "starry_night",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

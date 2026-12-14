@@ -1,0 +1,25 @@
+[
+  {
+    "capeID": "mojang_cape",
+    "info": {
+      "capeName": "Mojang Banner",
+      "description": "Red cape featuring the iconic red and white Mojang Studios logo",
+      "capeTags": [
+        "From the Authors",
+        "red",
+        "mojang",
+        "minecon"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/mojang.png",
+        "spriteSHA": "554677e38eff7f095cc767944cf52a88f527973f",
+        "spriteName": "mojang",
+        "spriteID": "mojang",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

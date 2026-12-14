@@ -1,12 +1,12 @@
 [
   {
-    "capeID": "aetheria_cape",
+    "capeID": "jef_cape",
     "info": {
-      "capeName": "Aetheria Cape",
-      "description": "This cape has the icon of the Aetheria mod on a blue background",
+      "capeName": "JEF Cape",
+      "description": "This cape has the icon of the JEF mod on a black background",
       "capeTags": [
-        "Aetheria","From The Authors",
-        "ASM"
+        "JEF","From The Authors",
+        "JustEnoughFakepixel"
       ]
     },
     "sprites": [

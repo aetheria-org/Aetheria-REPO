@@ -1,0 +1,25 @@
+[
+  {
+    "capeID": "minecon_11_cape",
+    "info": {
+      "capeName": "Minecon 2011",
+      "description": "A dark red cape featuring a red Creeper face centered on the",
+      "capeTags": [
+        "From the Authors",
+        "mojang",
+        "minecon",
+        "red"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/minecon_11.png",
+        "spriteSHA": "e76492f766747a086823626b4d892e782e537970",
+        "spriteName": "minecon_11",
+        "spriteID": "minecon_11",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

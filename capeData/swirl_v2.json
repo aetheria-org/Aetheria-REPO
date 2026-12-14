@@ -1,0 +1,26 @@
+[
+  {
+    "capeID": "swirl_v2_cape",
+    "info": {
+      "capeName": "Swirl",
+      "description": "A dynamic spiral pattern in vibrant blue and white hues",
+      "capeTags": [
+        "From the Authors",
+        "swirl",
+        "abstract",
+        "pattern",
+        "blue"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/swirl_v2.png",
+        "spriteSHA": "a24014f69e1f695c091782541dcfde822d4cc6c2",
+        "spriteName": "swirl_v2",
+        "spriteID": "swirl_v2",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]
