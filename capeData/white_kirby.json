@@ -1,0 +1,26 @@
+[
+  {
+    "capeID": "white_kirby_cape",
+    "info": {
+      "capeName": "White Kirby",
+      "description": "White circular character resembling Kirby with rosy cheeks",
+      "capeTags": [
+        "From the Authors",
+        "kirby",
+        "white",
+        "gaming",
+        "pixel art"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/white_kirby.png",
+        "spriteSHA": "408fff7c3b3cf7adcdf4001b6ddb51570046cb42",
+        "spriteName": "white_kirby",
+        "spriteID": "white_kirby",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

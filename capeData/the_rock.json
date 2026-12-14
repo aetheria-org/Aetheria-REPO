@@ -1,0 +1,25 @@
+[
+  {
+    "capeID": "the_rock_cape",
+    "info": {
+      "capeName": "The Rock",
+      "description": "bocchi character from show bocchi the rock",
+      "capeTags": [
+        "From the Authors",
+        "rock",
+        "music",
+        "bocchi"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/the_rock.png",
+        "spriteSHA": "22c834b79d9669ddb97bc783bfae591dd7fbf7e3",
+        "spriteName": "the_rock",
+        "spriteID": "the_rock",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

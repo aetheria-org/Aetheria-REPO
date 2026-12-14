@@ -1,0 +1,26 @@
+[
+  {
+    "capeID": "yinyang_cape",
+    "info": {
+      "capeName": "YinYang",
+      "description": "A black and white circular yinyang symbol split evenly down the middle",
+      "capeTags": [
+        "From the Authors",
+        "yinyang",
+        "monochrome",
+        "symbol",
+        "abstract"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/yinyang.png",
+        "spriteSHA": "e2fd6e2f6b14a67fd7cd4b7254b0769cbc9bdf67",
+        "spriteName": "yinyang",
+        "spriteID": "yinyang",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "capeID": "warm_cat_cape",
+    "info": {
+      "capeName": "Warm Cat",
+      "description": "a warm color cape with a small cat in it",
+      "capeTags": [
+        "From the Authors",
+        "cat",
+        "animal",
+        "cozy"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/warm_cat.png",
+        "spriteSHA": "17c00260144bb524468399c9b286315208ad8733",
+        "spriteName": "warm_cat",
+        "spriteID": "warm_cat",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

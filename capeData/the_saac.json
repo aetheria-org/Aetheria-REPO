@@ -1,0 +1,25 @@
+[
+  {
+    "capeID": "the_saac_cape",
+    "info": {
+      "capeName": "The Saac",
+      "description": "A dark blue cape featuring a meme saac cryin",
+      "capeTags": [
+        "From the Authors",
+        "blue",
+        "meme",
+        "saac"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/the_saac.png",
+        "spriteSHA": "1f62c0ee93647ac6b10187f8e1ee385913eb80f9",
+        "spriteName": "the_saac",
+        "spriteID": "the_saac",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]

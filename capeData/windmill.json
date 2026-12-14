@@ -1,0 +1,26 @@
+[
+  {
+    "capeID": "windmill_cape",
+    "info": {
+      "capeName": "Windmill",
+      "description": "A white windmill scene depicted in pixel art style against a black sky",
+      "capeTags": [
+        "From the Authors",
+        "windmill",
+        "sky",
+        "night",
+        "white"
+      ]
+    },
+    "sprites": [
+      {
+        "spriteURL": "https://raw.githubusercontent.com/aetheria-org/Aetheria-REPO/refs/heads/main/capeTextures/windmill.png",
+        "spriteSHA": "ec38ac31db4f0a2c1ad3c6451169a38e74cf63b5",
+        "spriteName": "windmill",
+        "spriteID": "windmill",
+        "frames": 1,
+        "frameSpeed": 0
+      }
+    ]
+  }
+]
