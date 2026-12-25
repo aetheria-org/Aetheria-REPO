@@ -7,5 +7,5 @@
   { "name": "rykhvrnce", "scaleX": 1.4, "scaleY": 1.2, "scaleZ": 0.3 },
   { "name": "cecl", "scale": 2 },
   { "name": "imsus", "scaleX": 0.6, "scaleY": 0.2, "scaleZ": 2.0 },
-  { "name": "SkibidiToiletRAH", "scaleX": 10, "scaleY": 0.4, "scaleZ": 10 }
+  { "name": "SkibidiToiletRAH", "scaleX": 5, "scaleY": 0.4, "scaleZ": 5 }
 ]
